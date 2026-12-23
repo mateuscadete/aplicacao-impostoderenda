@@ -9,7 +9,9 @@
 ![Tabela din%C3%A2mica](https://img.shields.io/badge/tabela-din%C3%A2mica-EE37BF)
 
 <!-- Substitua pelo print da planilha: -->
-![Visão geral da aplicação](docs/preview.png)
+![Aba Titular](docs/titular.png)
+![Aba Informes](docs/informes.png)
+![Aba Notas](docs/notas.png)
 
 </div>
 
